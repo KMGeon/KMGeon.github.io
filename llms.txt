@@ -7,13 +7,13 @@ sitemap: false
 
 > {{ site.description }} — 서버 개발자 {{ site.author.name }}가 Spring Batch, 트랜잭션, 테스트, AWS·Redis 인프라 등 백엔드 실무에서 배운 내용을 정리한 한국어 기술 블로그입니다.
 
-이 사이트는 Jekyll 기반 정적 블로그이며, 모든 글은 실무 경험과 문제 해결 과정을 다룹니다. 카테고리는 Server(서버/Spring), Infra(AWS·Redis·CI/CD), AI(개발 도구), Book(독서 리뷰)로 구성됩니다.
+이 사이트는 Jekyll 기반 정적 블로그이며, 모든 글은 실무 경험과 문제 해결 과정을 다룹니다. 카테고리는 Server(서버/Spring), Infra(AWS·Redis·CI/CD), AI(개발 도구), Book(독서 리뷰), Etc(개발 환경·해커톤 후기)로 구성됩니다.
 
 - 저자: {{ site.author.name }} ({{ site.author.url }})
 - 사이트: {{ site.url }}{{ site.baseurl }}/
 - RSS: {{ site.url }}{{ site.baseurl }}/feed.xml
 
-{%- assign cats = "Server,Infra,AI,Book" | split: "," -%}
+{%- assign cats = "Server,Infra,AI,Book,Etc" | split: "," -%}
 {%- assign posts = site.pages | where: "layout", "post" -%}
 {% for cat in cats %}{% assign cat_posts = posts | where: "category", cat | sort: "date" | reverse %}{% if cat_posts.size > 0 %}
 ## {{ cat }}
