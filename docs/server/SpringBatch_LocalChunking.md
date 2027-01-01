@@ -10,8 +10,7 @@ permalink: /spring-batch-local-chunking/
 
 # 서론
 
-데이터 마이그레이션을 다루면서 MySQL `LOAD DATA`로 적재 병목을 풀었던 경험을 이전 글에 적었다.
-Read와 Processor는 파티셔닝이나 병렬 처리로 어떻게든 끌어올릴 수 있다. 그런데 결국 마지막에 남는 건 Write다.
+배치에서 Read와 Processor는 파티셔닝이나 병렬 처리로 끌어올릴 수 있다. 그런데 Write가 무거운 작업이라면 이야기가 다르다.
 
 외부 쿠폰 발급 API를 호출하거나, 무거운 insert/update를 날리거나, 파일을 만들어서 어딘가로 보내는 작업.
 이런 Writer는 read/process가 아무리 빨라도 write 한 번에 수백 ms씩 깔리면 거기서 전체 처리량이 막힌다.
