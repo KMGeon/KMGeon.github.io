@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 7편 - Lock Condition과 BlockingQueue"
-date: 2026-12-18 09:07:00 +0900
+date: 2025-08-23 09:07:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "Condition", "BlockingQueue"]
 excerpt: "Condition으로 생산자와 소비자의 대기 공간을 나누고, BlockingQueue의 4가지 처리 방식을 비교"

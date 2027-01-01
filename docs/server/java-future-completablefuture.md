@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 10편 - Future와 CompletableFuture"
-date: 2026-12-18 09:10:00 +0900
+date: 2025-08-24 09:10:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "Future", "CompletableFuture"]
 excerpt: "비동기 작업의 결과를 받는 Future의 올바른 사용법과 취소, CompletableFuture로 작업을 조합하는 방법"

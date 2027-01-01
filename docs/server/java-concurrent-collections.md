@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 8편 - 스레드 안전한 컬렉션"
-date: 2026-12-18 09:08:00 +0900
+date: 2025-08-24 09:08:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "ConcurrentHashMap", "컬렉션"]
 excerpt: "synchronized 래퍼부터 ConcurrentHashMap, CopyOnWriteArrayList, BlockingQueue까지 상황별 선택 기준"

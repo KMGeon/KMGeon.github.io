@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 3편 - join으로 스레드 끝날 때까지 기다리기"
-date: 2026-12-18 09:03:00 +0900
+date: 2025-08-16 09:03:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "join"]
 excerpt: "join()의 동작 원리와 순차 실행·결과 모으기·타임아웃 사용법, 주의할 점"

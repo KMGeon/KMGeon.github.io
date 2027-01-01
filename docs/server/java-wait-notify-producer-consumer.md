@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 5편 - wait/notify와 생산자-소비자 문제"
-date: 2026-12-18 09:05:00 +0900
+date: 2025-08-18 09:05:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "wait-notify", "생산자-소비자"]
 excerpt: "크기가 정해진 큐 예제로 보는 생산자-소비자 문제와 wait()·notify()의 동작, 남는 한계"

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 9편 - Executor와 스레드 풀"
-date: 2026-12-18 09:09:00 +0900
+date: 2025-08-24 09:09:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "ExecutorService", "스레드 풀"]
 excerpt: "스레드 풀이 작업을 받는 순서, 풀 전략, 작업 거절 정책, 우아한 종료 정리"
