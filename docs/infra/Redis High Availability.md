@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Redis High Availability"
-date: 2025-08-01
+date: 2025-09-16
 category: Infra
 tags: ["Redis", "Sentinel", "HAProxy", "Docker"]
 excerpt: "Docker로 Redis Master-Slave, Sentinel, HAProxy를 조합해 자동 장애 복구와 읽기 분산을 갖춘 고가용성 환경을 구축하는 방법을 다룬다"
