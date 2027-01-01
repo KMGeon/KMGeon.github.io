@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 6편 - synchronized의 한계와 ReentrantLock"
-date: 2026-12-18 09:06:00 +0900
+date: 2025-08-17 09:06:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "ReentrantLock", "synchronized"]
 excerpt: "LockSupport에서 시작해 tryLock, 공정 모드, 사용자별 락까지 은행 계좌 예제로 정리한 ReentrantLock"

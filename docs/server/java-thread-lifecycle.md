@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 1편 - 스레드 생명주기와 6가지 상태"
-date: 2026-12-18 09:01:00 +0900
+date: 2025-08-16 09:01:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "Thread State"]
 excerpt: "NEW부터 TERMINATED까지 6가지 스레드 상태와, 어떤 메서드가 상태를 어떻게 바꾸는지 정리"

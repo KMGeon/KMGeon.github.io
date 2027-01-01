@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "자바 멀티스레드 2편 - 메모리 가시성과 volatile"
-date: 2026-12-18 09:02:00 +0900
+date: 2025-08-16 09:02:00 +0900
 category: Server
 tags: ["Java", "멀티스레드", "volatile", "JMM"]
 excerpt: "다른 스레드가 바꾼 값이 보이지 않는 이유와 volatile이 보장하는 것, 보장하지 않는 것"
